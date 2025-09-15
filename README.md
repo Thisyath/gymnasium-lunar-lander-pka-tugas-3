@@ -1,12 +1,5 @@
 # Simple Reflex-Based Lunar Lander Agent - Pengantar Kecerdasan Artifisial
 
-Nama Anggota :
-- Hadri Harazit (11231029)
-- Muhammad Aqil Saputra (11231047)
-- Muhammad Shadiq Al-Fatiy (11231065)
-- Nurul Assyifah (11231075)
-- Thisya Darmala (11241083)
-
 Tugas ini menggunakan environment Gymnasium untuk mengimplementasikan agen berbasis reflex sederhana yang dapat mengontrol pesawat Lunar Lander. Lunar Lander merupakan masalah klasik optimasi trajectory roket yang membutuhkan pesawat untuk mendarat dengan aman. Secara objektif tujuan dari penggunaan environment Gymnasium dalam implementasi agen cerdas adalah sebagai berikut :
 - Mengimplementasikan agent reflex-based untuk mengontrol Lunar Lander.
 - Membandingkan performa agen random dengan agen yang lebih baik.
